@@ -74,24 +74,28 @@ Objetivo: [tirar uma ideia do papel].
 
 ## Minha entrega
 
-Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada passo, sem dados pessoais.
-
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="1015" height="670" alt="image" src="https://github.com/user-attachments/assets/51472c88-49ee-4d68-b63e-52278b8e02f0" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="1020" height="355" alt="image" src="https://github.com/user-attachments/assets/41bb7ebc-c75f-4afa-9915-429781ccf6a8" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="1030" height="737" alt="image" src="https://github.com/user-attachments/assets/f3b94a55-8139-4ac0-b6a2-70ce32f91733" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="946" height="292" alt="image" src="https://github.com/user-attachments/assets/a5364a9d-db61-4d7f-b4e6-d2ddb0812b79" />
+
+> Nota: Nesse modelo que eu estava usando o Google Antigravity (Gemini Helium - Medium) não tinha capacidade de ler arquivos .HTML. Eu mudei para High 
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito legal experimentar e colaborar com mais esse conteúdo.
