@@ -98,4 +98,4 @@ Objetivo: [tirar uma ideia do papel].
 
 ### Como foi para você
 
-Foi muito legal experimentar e colaborar com mais esse conteúdo.
+Foi muito legal explorar funcionalidades diferentes e colaborar com mais esse conteúdo.
